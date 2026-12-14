@@ -742,6 +742,16 @@ footer nav a{padding-block:10px}footer nav a:hover{color:var(--vink)}
 :root[dir=rtl] .pk-photo .bub::after{right:auto;left:20px}
 .ib.lang{width:auto;min-width:44px;padding:0 13px;font:700 14px/1 Cairo,Inter,sans-serif;color:var(--ink)}
 :root[lang=ar] .ib.lang{font-family:Inter,sans-serif;font-size:13px}
+/* mobile polish: keep floating helpers from covering content */
+@media(max-width:640px){
+.lampw{width:56px;left:max(8px,env(safe-area-inset-left,0px));bottom:max(8px,env(safe-area-inset-bottom,0px))}
+.lampw .press,.lampw .larr{display:none}
+.fabw,.fab{width:50px;height:50px}
+.fabw{right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,env(safe-area-inset-bottom,0px))}
+.fab .i{width:28px;height:28px}
+.fabw .peekhead{display:none}
+.pby{padding-bottom:78px}
+}
 </style>
 </head>
 <body>
