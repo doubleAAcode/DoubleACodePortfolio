@@ -4,6 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LUMA Media Production</title>
+<meta name="description" content="LUMA Media Production: creative video production, hybrid real-filming plus AI commercials, fully AI-generated ads and a $900 monthly content package. Based in Lebanon.">
+<meta name="theme-color" content="#0c0a12">
+<link rel="canonical" href="https://doubleacode.com/portfolios/lumaMedia/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LUMA Media Production">
+<meta property="og:description" content="Creative video production, hybrid and AI commercials, and a monthly content package.">
+<meta property="og:url" content="https://doubleacode.com/portfolios/lumaMedia/">
+<meta property="og:image" content="https://doubleacode.com/portfolios/lumaMedia/media/p/hy1.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Website for a video production studio offering hybrid commercials that mix real filming with AI effects, fully AI-generated commercials, and a $900 monthly content package of 12 videos and 5 Instagram designs. Visitors browse each service on its own page, watch an animated explainer of how the monthly content is filmed, see starting prices and what each quote is based on, see the brands the studio has worked with, and contact it on WhatsApp, email or Instagram. Deep purple and white layout with a crew of animated 3D characters holding signs, peeking from buttons and appearing in phone screens. A studio landing page and price list.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23722bca%22 d=%22M12 0C12.4 7.2 16.8 11.6 24 12C16.8 12.4 12.4 16.8 12 24C11.6 16.8 7.2 12.4 0 12C7.2 11.6 11.6 7.2 12 0Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -742,16 +751,114 @@ footer nav a{padding-block:10px}footer nav a:hover{color:var(--vink)}
 :root[dir=rtl] .pk-photo .bub::after{right:auto;left:20px}
 .ib.lang{width:auto;min-width:44px;padding:0 13px;font:700 14px/1 Cairo,Inter,sans-serif;color:var(--ink)}
 :root[lang=ar] .ib.lang{font-family:Inter,sans-serif;font-size:13px}
-/* mobile polish: keep floating helpers from covering content */
+/* ===== Mobile app layout (phones only; desktop untouched) ===== */
+.pby a{display:inline-block;padding:10px 6px;margin:-10px -2px}
+.dock{display:none}
 @media(max-width:640px){
-.lampw{width:56px;left:max(8px,env(safe-area-inset-left,0px));bottom:max(8px,env(safe-area-inset-bottom,0px))}
+:root{--dockh:64px}
+body{padding-bottom:calc(var(--dockh) + 22px + env(safe-area-inset-bottom,0px))}
+.wrap{padding-inline:16px}
+.band{padding-block:34px}
+
+/* header: slim, logo + two toggles */
+.bar{height:56px;gap:10px}
+.logo{min-height:44px}
+.logo .lg{height:34px;width:68px}
+.tools{margin-inline-start:auto;gap:8px}
+.tools .ib.ig,.tools .ib.wa,.tools .btn,#menuBtn{display:none!important}
+.drawer{display:none!important}
+
+/* bottom dock */
+.dock{display:flex;align-items:center;justify-content:space-between;position:fixed;z-index:65;left:62px;right:10px;bottom:max(10px,env(safe-area-inset-bottom,0px));height:var(--dockh);padding:0 8px;border-radius:26px;background:color-mix(in srgb,var(--card) 90%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border:1px solid var(--vline);box-shadow:0 18px 40px -14px rgb(20 0 50/.55)}
+.dock a{flex:1;min-width:0;display:grid;justify-items:center;align-content:center;gap:3px;height:52px;border-radius:18px;font:600 11px/1 Inter,Cairo,sans-serif;color:var(--ink3);transition:background .2s,color .2s}
+.dock a .i{width:23px;height:23px}
+.dock a.on{background:var(--vsoft);color:var(--vink)}
+.dock a.dk-wa{flex:0 0 58px;height:58px;margin-top:-26px;border-radius:50%;background:var(--wa);color:#fff;box-shadow:0 14px 26px -10px rgb(31 190 90/.8),0 0 0 5px var(--bg);align-content:center}
+.dock a.dk-wa .i{width:30px;height:30px}
+.fabw{display:none}
+.lampw{width:50px;left:6px;bottom:max(12px,env(safe-area-inset-bottom,0px))}
 .lampw .press,.lampw .larr{display:none}
-.fabw,.fab{width:50px;height:50px}
-.fabw{right:max(10px,env(safe-area-inset-right,0px));bottom:max(10px,env(safe-area-inset-bottom,0px))}
-.fab .i{width:28px;height:28px}
-.fabw .peekhead{display:none}
-.pby{padding-bottom:78px}
+.pby{padding-bottom:20px}
+
+/* section heads: plain and left-aligned */
+.sh,.sh.c{display:block;text-align:start;margin-bottom:18px}
+.sh .eyebrow,.wh .eyebrow{display:none}
+.sh h2,.wh h2{font-size:27px;line-height:1.15;margin-bottom:8px}
+.sh .lead,.wh .lead{font-size:14.5px;line-height:1.55;margin:0}
+
+/* hero: the billboard leads, copy sits under it */
+.hero{padding-top:6px}
+.hero .hgrid{display:flex;flex-direction:column;gap:0}
+.hero .hstage{order:-1;height:min(330px,86vw);width:100%;max-width:none;margin:0 0 14px}
+.hero .hstage{height:300px;margin-bottom:22px}
+.hero .hbb{width:71%;right:0;top:4px}
+.hero .hled{display:none}
+.hero .dirb{left:0;height:84%;bottom:0}
+.hero .dirb .sign{left:0;right:-4%;padding:9px 3px;border-radius:11px}
+.hero .dirb .sign b{font-size:clamp(13px,3.8vw,15px);letter-spacing:-.03em;white-space:nowrap}
+.hero .hstage .gch,.hero .hstage .star,.hero .dirq{display:none}
+.hero .htxt{padding:4px 0 6px}
+.hero .htxt .eyebrow,.hero .htxt .lead,.hero .row .bwa{display:none}
+.hero h1{font-size:clamp(30px,9vw,38px);line-height:1.08;margin:0 0 8px}
+.hero .tagline{font-size:16px;margin:0}
+.hero .slogan{display:inline-block;margin:12px 0 16px;font-size:18px}
+.hero .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hero .row .btn{justify-content:center;padding-inline:10px;font-size:14px;gap:7px;min-height:48px}
+.hero .ticker{margin-top:14px;padding-block:12px}
+.hled,.hled span{font-size:12px}
+
+/* services: swipeable cards */
+.svc{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:6px 16px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.svc::-webkit-scrollbar{display:none}
+.svc>.card{flex:0 0 86%;scroll-snap-align:center;border-radius:24px}
+.svc>.card:hover{transform:none}
+
+/* pricing explainer: tighter */
+.how{margin-top:22px}
+.hbig{font-size:26px}
+
+/* process: keep the timeline, trim the size */
+.road{padding-top:44px;row-gap:40px}
+.rtag{top:-40px;font-size:12.5px}
+.rtag.start{inset-inline-start:92px}
+.rtag.wrap{inset-inline-end:0;top:-36px}
+
+/* work: two-up reels grid */
+.wh .popc,.wh .whc{display:none}
+.wh{margin-bottom:6px}
+.vgroups{display:grid;gap:16px}
+.vgrp{grid-template-columns:minmax(0,1fr);gap:12px;padding:14px;border-radius:22px}
+.vgh{display:block}
+.vgh .top{margin-bottom:6px}
+.vgh h3{font-size:20px}
+.vgh p{font-size:13.5px;margin:0 0 4px}
+.vrow .vt.wide{grid-column:1/-1;aspect-ratio:16/9}
+.vrow{display:grid;grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-columns:auto;overflow:visible;margin:0;padding:0;gap:10px;scroll-snap-type:none}
+.wfoot{display:grid;grid-template-columns:1fr;gap:10px;margin-top:18px}
+.wfoot .btn{justify-content:center;min-height:48px}
+
+/* clients: compact logo wall */
+.bbw{padding-inline:0}
+.crew,.ground,.legs{display:none}
+.clients{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cl{gap:5px}
+.cl figcaption,.cl span{font-size:11px}
+
+/* contact: just the actions */
+.htag{display:none}
+.cta{padding:22px 16px 0;gap:18px}
+.callfig{height:300px;margin-bottom:-34px}
+
+/* tap targets + readable text */
+.lnk{min-height:44px!important;padding-block:2px}
+.lamps{height:46px}
+.hf{min-height:44px;font-size:14px}
+.key{min-height:44px;display:inline-flex;align-items:center}
+.btn.small{min-height:44px}
+.hst b,.hmd b{font-size:12px}
 }
+@media(max-width:640px){.dock a span{white-space:nowrap}}
+@media(max-width:360px){.dock{left:56px;right:6px;padding:0 4px}.dock a{font-size:10px}.dock a .i{width:21px;height:21px}.dock a.dk-wa{flex-basis:50px;height:50px;margin-top:-22px}.lampw{width:44px}}
 </style>
 </head>
 <body>
@@ -936,8 +1043,8 @@ footer nav a{padding-block:10px}footer nav a:hover{color:var(--vink)}
           <p data-t>To receive a customized quote, simply tell us more about your project or the service you're interested in. Message us on WhatsApp or send us an email and we'll get back to you with your price.</p>
           <div class="cards3">
             <a class="cc" data-wa href="#" target="_blank" rel="noopener"><span class="bico wa"><svg class="i"><use href="#i-whatsapp-logo-f"/></svg></span><span><small data-t>WhatsApp</small><b dir="ltr">+961 81 029 731</b></span></a>
-            <a class="cc" data-ig href="#" target="_blank" rel="noopener"><span class="bico ig"><svg class="i"><use href="#i-instagram-logo-f"/></svg></span><span><small data-t>Instagram</small><b>@lumamediaproduction</b></span></a>
-            <a class="cc" data-mail href="#"><span class="bico em"><svg class="i"><use href="#i-envelope-simple-d"/></svg></span><span><small data-t>Email</small><b>lumamediaproduction<wbr>@gmail.com</b></span></a>
+            <a class="cc" data-ig href="#" target="_blank" rel="noopener"><span class="bico ig"><svg class="i"><use href="#i-instagram-logo-f"/></svg></span><span><small data-t>Instagram</small><b dir="ltr">@lumamediaproduction</b></span></a>
+            <a class="cc" data-mail href="#"><span class="bico em"><svg class="i"><use href="#i-envelope-simple-d"/></svg></span><span><small data-t>Email</small><b dir="ltr">lumamediaproduction<wbr>@gmail.com</b></span></a>
           </div>
         </div>
         <div class="callfig">
@@ -972,13 +1079,24 @@ footer nav a{padding-block:10px}footer nav a:hover{color:var(--vink)}
     </nav>
     <div class="fcontact">
       <a data-wa href="#" target="_blank" rel="noopener"><span class="bico wa"><svg class="i"><use href="#i-whatsapp-logo-f"/></svg></span><span dir="ltr">+961 81 029 731</span></a>
-      <a data-ig href="#" target="_blank" rel="noopener"><span class="bico ig"><svg class="i"><use href="#i-instagram-logo-f"/></svg></span>@lumamediaproduction</a>
-      <a data-mail href="#"><span class="bico em"><svg class="i"><use href="#i-envelope-simple-d"/></svg></span>lumamediaproduction@gmail.com</a>
+      <a data-ig href="#" target="_blank" rel="noopener"><span class="bico ig"><svg class="i"><use href="#i-instagram-logo-f"/></svg></span><bdi dir="ltr">@lumamediaproduction</bdi></a>
+      <a data-mail href="#"><span class="bico em"><svg class="i"><use href="#i-envelope-simple-d"/></svg></span><bdi dir="ltr">lumamediaproduction<wbr>@gmail.com</bdi></a>
     </div>
     <p class="copy">© <span id="yr"></span> LUMA Media Production</p>
   </div>
 </footer>
 <div class="pby">Powered by <a href="https://doubleacode.com" target="_blank" rel="noopener">DoubleACode</a></div>
+<nav class="dock" aria-label="Quick navigation">
+  <a href="#services" data-nav="services"><svg class="i"><use href="#i-film-slate-d"/></svg><span data-t>Services</span></a>
+  <a href="#work" data-nav="work"><svg class="i"><use href="#i-play-circle-d"/></svg><span data-t>Our work</span></a>
+  <a class="dk-wa" data-wa data-ta href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="i"><use href="#i-whatsapp-logo-f"/></svg></a>
+  <a href="#clients" data-nav="clients"><svg class="i"><use href="#i-handshake-d"/></svg><span data-t>Clients</span></a>
+  <a href="#contact" data-nav="contact"><svg class="i"><use href="#i-chat-circle-text-d"/></svg><span data-t>Contact</span></a>
+</nav>
+<script>
+(function(){var m={services:'services',process:'services',work:'work',clients:'clients',contact:'contact'},L=[].slice.call(document.querySelectorAll('.dock [data-nav]'));if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){L.forEach(function(a){a.classList.toggle('on',a.dataset.nav===m[e.target.id])})}})},{rootMargin:'-45% 0px -50% 0px'});Object.keys(m).forEach(function(id){var n=document.getElementById(id);if(n)io.observe(n)})})();
+</script>
+
 
 <div class="fabw"><span class="peekhead" aria-hidden="true"><span class="ch photo"></span></span><a class="fab" data-wa href="#" target="_blank" rel="noopener" data-ta aria-label="Chat on WhatsApp"><svg class="i"><use href="#i-whatsapp-logo-f"/></svg></a></div>
 
