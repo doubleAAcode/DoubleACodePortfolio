@@ -1,3 +1,10 @@
 {
-  "framework": "tanstack-start"
+  "framework": "tanstack-start",
+  "redirects": [
+    {
+      "source": "/portfolios/lumaMedia",
+      "destination": "/portfolios/lumaMedia/",
+      "permanent": false
+    }
+  ]
 }
